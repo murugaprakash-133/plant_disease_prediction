@@ -23,6 +23,9 @@ ENV/
 # Dataset - Large files
 model_training_notebook/plantvillage dataset/
 plantvillage dataset/
+*.zip
+*.tar.gz
+*.rar
 
 # Kaggle credentials
 kaggle.json
