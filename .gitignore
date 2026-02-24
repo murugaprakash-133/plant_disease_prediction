@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset - Large files
+model_training_notebook/plantvillage dataset/
+plantvillage dataset/
+
+# Kaggle credentials
+kaggle.json
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+*.pb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test images (optional - uncomment if you don't want to commit test images)
+# test_images/
+
+# Logs
+*.log
+logs/
